@@ -73,6 +73,10 @@ El siguiente esquema muestra la relación entre una red local y una red de área
 - [Cisco: qué es una red informática](https://www.cisco.com/site/us/en/learn/topics/networking/what-is-computer-networking.html).
 - [Cisco: diferencias entre un switch y un router](https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-vs-router.html).
 
+## 6. Recomendación de seguridad
+
+Para proteger una red doméstica o de una pequeña empresa, es recomendable utilizar una contraseña Wi-Fi segura, mantener actualizado el router y revisar qué dispositivos están conectados.
+
 ## Conclusión
 
 Las redes informáticas son esenciales para comunicar dispositivos y compartir información. Conocer la función de equipos como el router y el switch ayuda a comprender cómo se conectan los dispositivos y a identificar posibles problemas.
