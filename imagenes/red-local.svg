@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <rect width="800" height="360" fill="#f3f6fb"/>
+  <text x="400" y="40" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#183153">Ejemplo de red local</text>
+
+  <line x1="400" y1="110" x2="400" y2="155" stroke="#516b8a" stroke-width="4"/>
+  <line x1="400" y1="215" x2="220" y2="270" stroke="#516b8a" stroke-width="4"/>
+  <line x1="400" y1="215" x2="580" y2="270" stroke="#516b8a" stroke-width="4"/>
+
+  <rect x="320" y="65" width="160" height="60" rx="12" fill="#4a6fa5"/>
+  <text x="400" y="103" text-anchor="middle" font-family="Arial" font-size="22" fill="white">Router</text>
+
+  <rect x="320" y="155" width="160" height="60" rx="12" fill="#347f76"/>
+  <text x="400" y="193" text-anchor="middle" font-family="Arial" font-size="22" fill="white">Switch</text>
+
+  <rect x="140" y="265" width="160" height="60" rx="12" fill="#7355a1"/>
+  <text x="220" y="303" text-anchor="middle" font-family="Arial" font-size="20" fill="white">Ordenador 1</text>
+
+  <rect x="500" y="265" width="160" height="60" rx="12" fill="#7355a1"/>
+  <text x="580" y="303" text-anchor="middle" font-family="Arial" font-size="20" fill="white">Ordenador 2</text>
+</svg>

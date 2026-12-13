@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <rect width="800" height="360" fill="#f3f6fb"/>
+  <text x="400" y="40" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#183153">Conexión entre redes</text>
+
+  <line x1="240" y1="180" x2="300" y2="180" stroke="#516b8a" stroke-width="4"/>
+  <line x1="500" y1="180" x2="560" y2="180" stroke="#516b8a" stroke-width="4"/>
+
+  <rect x="40" y="115" width="200" height="130" rx="15" fill="#4a6fa5"/>
+  <text x="140" y="170" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="white">LAN 1</text>
+  <text x="140" y="205" text-anchor="middle" font-family="Arial" font-size="17" fill="white">Red de un edificio</text>
+
+  <rect x="300" y="115" width="200" height="130" rx="15" fill="#347f76"/>
+  <text x="400" y="170" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="white">WAN</text>
+  <text x="400" y="205" text-anchor="middle" font-family="Arial" font-size="17" fill="white">Conecta redes lejanas</text>
+
+  <rect x="560" y="115" width="200" height="130" rx="15" fill="#7355a1"/>
+  <text x="660" y="170" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="white">LAN 2</text>
+  <text x="660" y="205" text-anchor="middle" font-family="Arial" font-size="17" fill="white">Red de otro edificio</text>
+
+  <text x="400" y="310" text-anchor="middle" font-family="Arial" font-size="17" fill="#183153">Una WAN puede conectar redes locales situadas en distintos lugares.</text>
+</svg>
